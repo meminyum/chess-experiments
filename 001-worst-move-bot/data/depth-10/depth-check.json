@@ -1,0 +1,244 @@
+{
+ "main_depth": 10,
+ "comparison_depth": 8,
+ "intervals": "rates: Wilson 95%. differences: paired by game number, normal approximation 95%",
+ "main": {
+  "total": {
+   "games": 1000,
+   "win": {
+    "count": 0,
+    "percent": 0.0,
+    "ci95_percent": [
+     0.0,
+     0.38
+    ]
+   },
+   "draw": {
+    "count": 178,
+    "percent": 17.8,
+    "ci95_percent": [
+     15.55,
+     20.29
+    ]
+   },
+   "loss": {
+    "count": 822,
+    "percent": 82.2,
+    "ci95_percent": [
+     79.71,
+     84.45
+    ]
+   }
+  },
+  "as_white": {
+   "games": 500,
+   "win": {
+    "count": 0,
+    "percent": 0.0,
+    "ci95_percent": [
+     0.0,
+     0.76
+    ]
+   },
+   "draw": {
+    "count": 95,
+    "percent": 19.0,
+    "ci95_percent": [
+     15.8,
+     22.67
+    ]
+   },
+   "loss": {
+    "count": 405,
+    "percent": 81.0,
+    "ci95_percent": [
+     77.33,
+     84.2
+    ]
+   }
+  },
+  "as_black": {
+   "games": 500,
+   "win": {
+    "count": 0,
+    "percent": 0.0,
+    "ci95_percent": [
+     0.0,
+     0.76
+    ]
+   },
+   "draw": {
+    "count": 83,
+    "percent": 16.6,
+    "ci95_percent": [
+     13.6,
+     20.11
+    ]
+   },
+   "loss": {
+    "count": 417,
+    "percent": 83.4,
+    "ci95_percent": [
+     79.89,
+     86.4
+    ]
+   }
+  }
+ },
+ "comparison": {
+  "total": {
+   "games": 1000,
+   "win": {
+    "count": 0,
+    "percent": 0.0,
+    "ci95_percent": [
+     0.0,
+     0.38
+    ]
+   },
+   "draw": {
+    "count": 201,
+    "percent": 20.1,
+    "ci95_percent": [
+     17.73,
+     22.7
+    ]
+   },
+   "loss": {
+    "count": 799,
+    "percent": 79.9,
+    "ci95_percent": [
+     77.3,
+     82.27
+    ]
+   }
+  },
+  "as_white": {
+   "games": 500,
+   "win": {
+    "count": 0,
+    "percent": 0.0,
+    "ci95_percent": [
+     0.0,
+     0.76
+    ]
+   },
+   "draw": {
+    "count": 107,
+    "percent": 21.4,
+    "ci95_percent": [
+     18.03,
+     25.21
+    ]
+   },
+   "loss": {
+    "count": 393,
+    "percent": 78.6,
+    "ci95_percent": [
+     74.79,
+     81.97
+    ]
+   }
+  },
+  "as_black": {
+   "games": 500,
+   "win": {
+    "count": 0,
+    "percent": 0.0,
+    "ci95_percent": [
+     0.0,
+     0.76
+    ]
+   },
+   "draw": {
+    "count": 94,
+    "percent": 18.8,
+    "ci95_percent": [
+     15.62,
+     22.46
+    ]
+   },
+   "loss": {
+    "count": 406,
+    "percent": 81.2,
+    "ci95_percent": [
+     77.54,
+     84.38
+    ]
+   }
+  }
+ },
+ "main_minus_comparison": {
+  "total": {
+   "win": {
+    "points": 0.0,
+    "ci95_points": [
+     0.0,
+     0.0
+    ]
+   },
+   "draw": {
+    "points": -2.3,
+    "ci95_points": [
+     -5.63,
+     1.03
+    ]
+   },
+   "loss": {
+    "points": 2.3,
+    "ci95_points": [
+     -1.03,
+     5.63
+    ]
+   }
+  },
+  "as_white": {
+   "win": {
+    "points": 0.0,
+    "ci95_points": [
+     0.0,
+     0.0
+    ]
+   },
+   "draw": {
+    "points": -2.4,
+    "ci95_points": [
+     -7.3,
+     2.5
+    ]
+   },
+   "loss": {
+    "points": 2.4,
+    "ci95_points": [
+     -2.5,
+     7.3
+    ]
+   }
+  },
+  "as_black": {
+   "win": {
+    "points": 0.0,
+    "ci95_points": [
+     0.0,
+     0.0
+    ]
+   },
+   "draw": {
+    "points": -2.2,
+    "ci95_points": [
+     -6.72,
+     2.32
+    ]
+   },
+   "loss": {
+    "points": 2.2,
+    "ci95_points": [
+     -2.32,
+     6.72
+    ]
+   }
+  }
+ },
+ "games_with_identical_moves": 35,
+ "games_with_same_outcome": 711
+}

@@ -1,0 +1,10 @@
+{
+ "games": 1000,
+ "depth": 8,
+ "seed": 1,
+ "hash_mb": 16,
+ "threads": 1,
+ "engine": "Stockfish 19",
+ "engine_path": "/opt/homebrew/bin/stockfish",
+ "python_chess": "2.1.0"
+}

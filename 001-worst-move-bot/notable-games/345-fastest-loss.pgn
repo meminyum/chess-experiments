@@ -1,0 +1,14 @@
+[Event "Worst Bot vs Random Bot"]
+[Site "local"]
+[Date "????.??.??"]
+[Round "345"]
+[White "Worst Bot"]
+[Black "Random Bot"]
+[Result "0-1"]
+[Termination "checkmate"]
+[Depth "10"]
+[WorstSeed "1/345/worst"]
+[RandomSeed "1/345/random"]
+
+1. g4 { played -1.19, best 0.25, ties 1 of 20 } 1... e5 2. f4 { played #-1, best -0.88, ties 2 of 21 } 2... Qh4# 0-1
+

@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+.venv/
+/001-worst-move-bot/my-run/

@@ -1,0 +1,16 @@
+# Chess experiments: findings
+
+I make short videos about chess bots with weird rules, and about chess and math. A video has room for one story and a few numbers. This repository has the rest: the full results, the data, the code, and what the results do not prove.
+
+| No. | Question | Short answer |
+|---|---|---|
+| [001](001-worst-move-bot/) | Can a bot that always plays the worst move lose every game? | No. Against a random bot it lost 822 of 1,000 games and drew 178. It never won. |
+
+More experiments are added when their videos are out.
+
+## How to look around
+- **Just curious?** Open the folder of an experiment. Its README starts with the answer and explains it.
+- **Want to see the games?** They are plain PGN files in `notable-games/`. Copy one into any chess viewer.
+- **Want to check me?** The raw data is in `data/`, the code is in `code/`, and each README ends with the commands to repeat the run.
+
+Found a mistake? Please open an issue.
