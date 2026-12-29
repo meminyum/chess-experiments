@@ -1,0 +1,27 @@
+{
+ "rule": "normal",
+ "games": 1000,
+ "checkmates": 443,
+ "draws": 557,
+ "ended_by": {
+  "50 moves": 81,
+  "checkmate": 443,
+  "repetition": 466,
+  "stalemate": 10
+ },
+ "winner": {
+  "white": 279,
+  "black": 164
+ },
+ "plies": {
+  "shortest": 5,
+  "median": 141.0,
+  "longest": 410
+ },
+ "pieces_left_median": {
+  "all": 6.0,
+  "draws": 7
+ },
+ "captures": 24269,
+ "returns": 0
+}

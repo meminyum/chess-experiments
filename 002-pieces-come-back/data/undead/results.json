@@ -1,0 +1,25 @@
+{
+ "rule": "undead",
+ "games": 1000,
+ "checkmates": 996,
+ "draws": 4,
+ "ended_by": {
+  "checkmate": 996,
+  "repetition": 4
+ },
+ "winner": {
+  "white": 505,
+  "black": 491
+ },
+ "plies": {
+  "shortest": 5,
+  "median": 325.0,
+  "longest": 2126
+ },
+ "pieces_left_median": {
+  "all": 24.0,
+  "draws": 30.5
+ },
+ "captures": 132689,
+ "returns": 125055
+}

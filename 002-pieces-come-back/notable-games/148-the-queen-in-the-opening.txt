@@ -1,0 +1,1027 @@
+Game 148: White wins, checkmate. 1021 half-moves, 316 captures, 311 returns.
+Captured most often: q from d8 (17x), N from b1 (17x), b from f8 (15x)
+Capital letters are White's pieces.
+
+1. d3
+1... h5
+2. Bg5
+2... e6
+3. Bxd8
+3... Na6
+4. Bh4
+4... Bb4+
+5. c3
+5... Bc5
+6. e4
+6... Be7
+7. Bxe7
+7... Nxe7
+8. a4
+8... d6
+9. d4
+9... Nb8
+10. d5
+10... e5
+11. Qe2
+11... a5
+12. Qd2
+12... f6       back: qd8                 FEN rnbqk2r/1pp1n1p1/3p1p2/p2Pp2p/P3P3/2P5/1P1Q1PPP/RN2KBNR w KQkq - 0 13
+13. Bd3
+13... Na6
+14. b4
+14... f5
+15. Nf3
+15... O-O
+16. Ng5
+16... Ng6
+17. h4         back: Bc1                 FEN r1bq1rk1/1pp3p1/n2p2n1/p2PppNp/PP2P2P/2PB4/3Q1PP1/RNB1K2R b KQ - 0 17
+17... Nf4
+18. O-O
+18... Rf6      back: bf8                 FEN r1bq1bk1/1pp3p1/n2p1r2/p2PppNp/PP2Pn1P/2PB4/3Q1PP1/RNB2RK1 w - - 3 19
+19. Bc2
+19... Rg6
+20. Qd1
+20... Rxg5
+21. hxg5
+21... Qxg5
+22. Bxf4
+22... exf4
+23. exf5
+23... axb4
+24. Nd2
+24... bxc3
+25. Ne4
+25... Qg4
+26. Nxc3
+26... Bxf5
+27. Bxf5
+27... Qxf5
+28. Re1
+28... Nc5
+29. Nb5
+29... Qf7
+30. Ra3
+30... g5       back: rh8                 FEN r4bkr/1pp2q2/3p4/1NnP2pp/P4p2/R7/5PP1/3QR1K1 w - - 0 31
+31. Nd4        back: Ph2                 FEN r4bkr/1pp2q2/3p4/2nP2pp/P2N1p2/R7/5PPP/3QR1K1 b - - 1 31
+31... Rh6
+32. Qb1        back: Bc1                 FEN r4bk1/1pp2q2/3p3r/2nP2pp/P2N1p2/R7/5PPP/1QB1R1K1 b - - 3 32
+32... Qxd5     back: pf7                 FEN r4bk1/1pp2p2/3p3r/2nq2pp/P2N1p2/R7/5PPP/1QB1R1K1 w - - 0 33
+33. Bb2
+33... Rxa4
+34. Rxa4       back: Pc2                 FEN 5bk1/1pp2p2/3p3r/2nq2pp/R2N1p2/8/1BP2PPP/1Q2R1K1 b - - 0 34
+34... Nxa4
+35. Ba1        back: Pb2                 FEN 5bk1/1pp2p2/3p3r/3q2pp/n2N1p2/8/1PP2PPP/BQ2R1K1 b - - 1 35
+35... Qxd4     back: pa7                 FEN 5bk1/ppp2p2/3p3r/6pp/n2q1p2/8/1PP2PPP/BQ2R1K1 w - - 0 36
+36. b3         back: Pe2                 FEN 5bk1/ppp2p2/3p3r/6pp/n2q1p2/1P6/2P1PPPP/BQ2R1K1 b - - 0 36
+36... Nc3      back: bc8                 FEN 2b2bk1/ppp2p2/3p3r/6pp/3q1p2/1Pn5/2P1PPPP/BQ2R1K1 w - - 1 37
+37. Qb2        back: Bf1                 FEN 2b2bk1/ppp2p2/3p3r/6pp/3q1p2/1Pn5/1QP1PPPP/B3RBK1 b - - 2 37
+37... Nxe2+
+38. Bxe2
+38... Qxb2
+39. Bxb2
+39... Re6
+40. h4
+40... gxh4
+41. Bc3
+41... d5
+42. Rd1        back: Pd2                 FEN 2b2bk1/ppp2p2/4r3/3p3p/5p1p/1PB5/2PPBPP1/3R2K1 b - - 1 42
+42... Rxe2
+43. Ra1        back: Pa2                 FEN 2b2bk1/ppp2p2/8/3p3p/5p1p/1PB5/P1PPrPP1/R5K1 b - - 1 43
+43... f3       back: ra8                 FEN r1b2bk1/ppp2p2/8/3p3p/7p/1PB2p2/P1PPrPP1/R5K1 w - - 0 44
+44. gxf3
+44... Re6
+45. Kh1        back: Ng1, Nb1            FEN r1b2bk1/ppp2p2/4r3/3p3p/7p/1PB2P2/P1PP1P2/RN4NK b - - 2 45
+45... a6
+46. Be5
+46... Rxe5
+47. Nc3        back: Pe2                 FEN r1b2bk1/1pp2p2/p7/3pr2p/7p/1PN2P2/P1PPPP2/R5NK b - - 1 47
+47... Re6      back: nb8                 FEN rnb2bk1/1pp2p2/p3r3/3p3p/7p/1PN2P2/P1PPPP2/R5NK w - - 2 48
+48. Nxd5       back: Qd1                 FEN rnb2bk1/1pp2p2/p3r3/3N3p/7p/1P3P2/P1PPPP2/R2Q2NK b - - 0 48
+48... Rg6      back: qd8                 FEN rnbq1bk1/1pp2p2/p5r1/3N3p/7p/1P3P2/P1PPPP2/R2Q2NK w - - 1 49
+49. Nf4
+49... Rg5
+50. Ngh3       back: Ph2                 FEN rnbq1bk1/1pp2p2/p7/6rp/5N1p/1P3P1N/P1PPPP1P/R2Q3K b - - 4 50
+50... Bxh3
+51. Nxh3
+51... Rg7
+52. a3         back: Bf1                 FEN rn1q1bk1/1pp2pr1/p7/7p/7p/PP3P1N/2PPPP1P/R2Q1B1K b - - 0 52
+52... Qf6
+53. e3
+53... a5       back: pe7                 FEN rn3bk1/1pp1ppr1/5q2/p6p/7p/PP2PP1N/2PP1P1P/R2Q1B1K w - - 0 54
+54. d4
+54... Nd7
+55. Nf4
+55... Qh6
+56. Bd3        back: Bc1                 FEN r4bk1/1ppnppr1/7q/p6p/3P1N1p/PP1BPP2/2P2P1P/R1BQ3K b - - 4 56
+56... a4
+57. b4
+57... e5
+58. dxe5
+58... Nxe5     back: pd7                 FEN r4bk1/1ppp1pr1/7q/4n2p/pP3N1p/P2BPP2/2P2P1P/R1BQ3K w - - 0 59
+59. Bb2
+59... Qg5
+60. Qf1        back: Ng1                 FEN r4bk1/1ppp1pr1/8/4n1qp/pP3N1p/P2BPP2/1BP2P1P/R4QNK b - - 3 60
+60... Bd6      back: bc8                 FEN r1b3k1/1ppp1pr1/3b4/4n1qp/pP3N1p/P2BPP2/1BP2P1P/R4QNK w - - 4 61
+61. Be4
+61... c6
+62. Nfh3
+62... Qe7
+63. f4
+63... Ng4
+64. f3
+64... f6
+65. Qc4+
+65... Kf8      back: ng8                 FEN r1b2kn1/1p1pq1r1/2pb1p2/7p/pPQ1BPnp/P3PP1N/1BP4P/R5NK w - - 2 66
+66. fxg4
+66... hxg4
+67. Ng5
+67... fxg5
+68. Qd4        back: Pd2                 FEN r1b2kn1/1p1pq1r1/2pb4/6p1/pP1QBPpp/P3P3/1BPP3P/R5NK b - - 1 68
+68... gxf4
+69. Ne2
+69... Rf7
+70. Rf1        back: Ra1                 FEN r1b2kn1/1p1pqr2/2pb4/8/pP1QBppp/P3P3/1BPPN2P/R4R1K b - - 3 70
+70... Nf6
+71. Bd3
+71... f3
+72. Nf4
+72... Bxf4
+73. Qxf4
+73... d5
+74. Qh6+
+74... Ke8
+75. Bg6
+75... Ne4      back: nb8                 FEN rnb1k3/1p2qr2/2p3BQ/3p4/pP2n1pp/P3Pp2/1BPP3P/R4R1K w - - 4 76
+76. Bxf7+      back: Pf2                 FEN rnb1k3/1p2qB2/2p4Q/3p4/pP2n1pp/P3Pp2/1BPP1P1P/R4R1K b - - 0 76
+76... Qxf7     back: pe7                 FEN rnb1k3/1p2pq2/2p4Q/3p4/pP2n1pp/P3Pp2/1BPP1P1P/R4R1K w - - 0 77
+77. Qh8+       back: Nb1                 FEN rnb1k2Q/1p2pq2/2p5/3p4/pP2n1pp/P3Pp2/1BPP1P1P/RN3R1K b - - 1 77
+77... Qf8
+78. Qxh4       back: Pg2                 FEN rnb1kq2/1p2p3/2p5/3p4/pP2n1pQ/P3Pp2/1BPP1PPP/RN3R1K b - - 0 78
+78... Be6
+79. d3
+79... fxg2+
+80. Kxg2
+80... Qf3+
+81. Kg1
+81... Bf5
+82. Be5
+82... c5       back: bf8                 FEN rn2kb2/1p2p3/8/2ppBb2/pP2n1pQ/P2PPq2/2P2P1P/RN3RK1 w - - 0 83
+83. Qh5+
+83... Kd7
+84. Nc3
+84... Nxc3
+85. Bxc3
+85... cxb4     back: rh8                 FEN rn3b1r/1p1kp3/8/3p1b1Q/pp4p1/P1BPPq2/2P2P1P/R4RK1 w - - 0 86
+86. Qxh8
+86... Be6
+87. Bxb4
+87... Nc6      back: pg7                 FEN r4b1Q/1p1kp1p1/2n1b3/3p4/pB4p1/P2PPq2/2P2P1P/R4RK1 w - - 1 88
+88. Rab1
+88... Rb8
+89. Rfe1       back: Bf1, Pg2            FEN 1r3b1Q/1p1kp1p1/2n1b3/3p4/pB4p1/P2PPq2/2P2PPP/1R2RBK1 b - - 4 89
+89... Qf6      back: pf7                 FEN 1r3b1Q/1p1kppp1/2n1bq2/3p4/pB4p1/P2PP3/2P2PPP/1R2RBK1 w - - 5 90
+90. Bc5
+90... Ke8
+91. d4
+91... Bd7
+92. Bb5
+92... b6
+93. c4
+93... dxc4
+94. d5
+94... Ne5      back: ng8                 FEN 1r2kbnQ/3bppp1/1p3q2/1BBPn3/p1p3p1/P3P3/5PPP/1R2R1K1 w - - 1 95
+95. Bxd7+      back: Pb2                 FEN 1r2kbnQ/3Bppp1/1p3q2/2BPn3/p1p3p1/P3P3/1P3PPP/1R2R1K1 b - - 0 95
+95... Kxd7
+96. Bd4
+96... Nh6      back: pc7                 FEN 1r3b1Q/2pkppp1/1p3q1n/3Pn3/p1pB2p1/P3P3/1P3PPP/1R2R1K1 w - - 2 97
+97. Rec1
+97... b5
+98. Rf1
+98... Qf5
+99. Rbd1       back: Nb1                 FEN 1r3b1Q/2pkppp1/7n/1p1Pnq2/p1pB2p1/P3P3/1P3PPP/1N1R1RK1 b - - 3 99
+99... f6
+100. Bxe5
+100... Nf7
+101. Qg8
+101... Nxe5    back: rh8                 FEN 1r3bQr/2pkp1p1/5p2/1p1Pnq2/p1p3p1/P3P3/1P3PPP/1N1R1RK1 w - - 0 102
+102. Qxh8
+102... Qg6
+103. h3        back: Pc2                 FEN 1r3b1Q/2pkp1p1/5pq1/1p1Pn3/p1p3p1/P3P2P/1PP2PP1/1N1R1RK1 b - - 0 103
+103... Qxc2
+104. hxg4
+104... Qxb2    back: bc8                 FEN 1rb2b1Q/2pkp1p1/5p2/1p1Pn3/p1p3P1/P3P3/1q3PP1/1N1R1RK1 w - - 0 105
+105. Qxf8
+105... c3
+106. Qg8
+106... c2
+107. Qe6+
+107... Kd8
+108. Qg8+
+108... Kd7
+109. Qe6+
+109... Ke8
+110. Qg8+
+110... Kd7
+111. Qe6+      back: Bc1                 FEN 1rb5/2pkp1p1/4Qp2/1p1Pn3/p5P1/P3P3/1qp2PP1/1NBR1RK1 b - - 9 111
+111... Ke8     back: rh8                 FEN 1rb1k2r/2p1p1p1/4Qp2/1p1Pn3/p5P1/P3P3/1qp2PP1/1NBR1RK1 w - - 10 112
+112. Bxb2
+112... Bxe6
+113. dxe6
+113... cxd1=Q  back: ph7                 FEN 1r2k2r/2p1p1pp/4Pp2/1p2n3/p5P1/P3P3/1B3PP1/1N1q1RK1 w - - 0 114
+114. Rxd1      back: Bf1, Pc2            FEN 1r2k2r/2p1p1pp/4Pp2/1p2n3/p5P1/P3P3/1BP2PP1/1N1R1BK1 b - - 0 114
+114... Nc4     back: bf8                 FEN 1r2kb1r/2p1p1pp/4Pp2/1p6/p1n3P1/P3P3/1BP2PP1/1N1R1BK1 w - - 1 115
+115. Bd4       back: Pb2                 FEN 1r2kb1r/2p1p1pp/4Pp2/1p6/p1nB2P1/P3P3/1PP2PP1/1N1R1BK1 b - - 2 115
+115... c6
+116. b4
+116... Nd6
+117. c4
+117... Nxc4
+118. f4
+118... Rd8     back: nb8                 FEN 1n1rkb1r/4p1pp/2p1Pp2/1p6/pPnB1PP1/P3P3/6P1/1N1R1BK1 w - - 1 119
+119. Rc1
+119... Nd6
+120. g5
+120... fxg5
+121. Be2
+121... gxf4
+122. Nc3       back: Qd1                 FEN 1n1rkb1r/4p1pp/2pnP3/1p6/pP1B1p2/P1N1P3/4B1P1/2RQ2K1 b - - 1 122
+122... fxe3    back: bc8                 FEN 1nbrkb1r/4p1pp/2pnP3/1p6/pP1B4/P1N1p3/4B1P1/2RQ2K1 w - - 0 123
+123. Bh5+      back: Ra1                 FEN 1nbrkb1r/4p1pp/2pnP3/1p5B/pP1B4/P1N1p3/6P1/R1RQ2K1 b - - 1 123
+123... g6      back: pd7                 FEN 1nbrkb1r/3pp2p/2pnP1p1/1p5B/pP1B4/P1N1p3/6P1/R1RQ2K1 w - - 0 124
+124. Qg4
+124... Rg8
+125. Ba7
+125... dxe6
+126. Bxb8
+126... Bg7
+127. Bxg6+     back: Pc2                 FEN 1Bbrk1r1/4p1bp/2pnp1B1/1p6/pP4Q1/P1N1p3/2P3P1/R1R3K1 b - - 0 127
+127... hxg6
+128. Ne4
+128... Nxe4
+129. Qxg6+
+129... Kf8
+130. Qxe4      back: Ph2                 FEN 1Bbr1kr1/4p1b1/2p1p3/1p6/pP2Q3/P3p3/2P3PP/R1R3K1 b - - 0 130
+130... Bd4
+131. Qf3+      back: Pf2                 FEN 1Bbr1kr1/4p3/2p1p3/1p6/pP1b4/P3pQ2/2P2PPP/R1R3K1 b - - 2 131
+131... Bf6
+132. Rd1       back: Pe2                 FEN 1Bbr1kr1/4p3/2p1pb2/1p6/pP6/P3pQ2/2P1PPPP/R2R2K1 b - - 4 132
+132... Rd5     back: qd8                 FEN 1Bbq1kr1/4p3/2p1pb2/1p1r4/pP6/P3pQ2/2P1PPPP/R2R2K1 w - - 5 133
+133. Rd3
+133... exf2+
+134. Kh1       back: Ng1                 FEN 1Bbq1kr1/4p3/2p1pb2/1p1r4/pP6/P2R1Q2/2P1PpPP/R5NK b - - 1 134
+134... fxg1=R+
+135. Rxg1      back: Pd2                 FEN 1Bbq1kr1/4p3/2p1pb2/1p1r4/pP6/P2R1Q2/2PPP1PP/6RK b - - 0 135
+135... e5
+136. Bxe5
+136... Rg6     back: nb8, pg7            FEN 1nbq1k2/4p1p1/2p2br1/1p1rB3/pP6/P2R1Q2/2PPP1PP/6RK w - - 1 137
+137. Rxd5      back: Bf1                 FEN 1nbq1k2/4p1p1/2p2br1/1p1RB3/pP6/P4Q2/2PPP1PP/5BRK b - - 0 137
+137... Qxd5
+138. Qxd5      back: Nb1                 FEN 1nb2k2/4p1p1/2p2br1/1p1QB3/pP6/P7/2PPP1PP/1N3BRK b - - 0 138
+138... cxd5    back: ph7                 FEN 1nb2k2/4p1pp/5br1/1p1pB3/pP6/P7/2PPP1PP/1N3BRK w - - 0 139
+139. Bxb8
+139... Bb2     back: ng8                 FEN 1Bb2kn1/4p1pp/6r1/1p1p4/pP6/P7/1bPPP1PP/1N3BRK w - - 1 140
+140. e3
+140... Bf5
+141. Bxb5
+141... Bxc2
+142. Bc7
+142... Nf6
+143. Rf1       back: Pf2                 FEN 5k2/2B1p1pp/5nr1/1B1p4/pP6/P3P3/1bbP1PPP/1N3R1K b - - 3 143
+143... Ne8
+144. Bg3       back: Ng1                 FEN 4nk2/4p1pp/6r1/1B1p4/pP6/P3P1B1/1bbP1PPP/1N3RNK b - - 5 144
+144... Rb6     back: pf7                 FEN 4nk2/4pppp/1r6/1B1p4/pP6/P3P1B1/1bbP1PPP/1N3RNK w - - 6 145
+145. Be2
+145... Nf6     back: pd7                 FEN 5k2/3ppppp/1r3n2/3p4/pP6/P3P1B1/1bbPBPPP/1N3RNK w - - 8 146
+146. Nf3
+146... d4      back: ra8                 FEN r4k2/3ppppp/1r3n2/8/pP1p4/P3PNB1/1bbPBPPP/1N3R1K w - - 0 147
+147. Nxd4
+147... Bxb1    back: qd8                 FEN r2q1k2/3ppppp/1r3n2/8/pP1N4/P3P1B1/1b1PBPPP/1b3R1K w - - 0 148
+148. Nf3       back: Qd1                 FEN r2q1k2/3ppppp/1r3n2/8/pP6/P3PNB1/1b1PBPPP/1b1Q1R1K b - - 1 148
+148... Bf5     back: nb8                 FEN rn1q1k2/3ppppp/1r3n2/5b2/pP6/P3PNB1/1b1PBPPP/3Q1R1K w - - 2 149
+149. Nh4
+149... Be6
+150. Qc2
+150... Bxa3    back: pb7                 FEN rn1q1k2/1p1ppppp/1r2bn2/8/pP5N/b3P1B1/2QPBPPP/5R1K w - - 0 151
+151. Bf3
+151... Bxb4
+152. Bf4
+152... d6
+153. g4
+153... g5
+154. d4
+154... Ra5
+155. Qe2       back: Pc2                 FEN 1n1q1k2/1p2pp1p/1r1pbn2/r5p1/pb1P1BPN/4PB2/2P1QP1P/5R1K b - - 2 155
+155... a3
+156. c3
+156... gxf4    back: pc7                 FEN 1n1q1k2/1pp1pp1p/1r1pbn2/r7/1b1P1pPN/p1P1PB2/4QP1P/5R1K w - - 0 157
+157. Qd3       back: Nb1                 FEN 1n1q1k2/1pp1pp1p/1r1pbn2/r7/1b1P1pPN/p1PQPB2/5P1P/1N3R1K b - - 1 157
+157... a2
+158. cxb4
+158... Rg5
+159. Nc3
+159... Na6
+160. Nxa2
+160... Bxa2
+161. exf4      back: Pb2                 FEN 3q1k2/1pp1pp1p/nr1p1n2/6r1/1P1P1PPN/3Q1B2/bP3P1P/5R1K b - - 0 161
+161... Nxb4
+162. Qa3
+162... Rxg4
+163. Bxg4
+163... Nxg4
+164. f3
+164... Bd5
+165. Nf5       back: Pa2                 FEN 3q1k2/1pp1pp1p/1r1p4/3b1N2/1n1P1Pn1/Q4P2/PP5P/5R1K b - - 2 165
+165... Nf6
+166. Re1       back: Bc1                 FEN 3q1k2/1pp1pp1p/1r1p1n2/3b1N2/1n1P1P2/Q4P2/PP5P/2B1R2K b - - 4 166
+166... e6
+167. Nxd6
+167... cxd6
+168. Bd2
+168... Nc6
+169. Qc3
+169... Qc7     back: pa7                 FEN 5k2/ppq2p1p/1rnppn2/3b4/3P1P2/2Q2P2/PP1B3P/4R2K w - - 4 170
+170. f5        back: Nb1                 FEN 5k2/ppq2p1p/1rnppn2/3b1P2/3P4/2Q2P2/PP1B3P/1N2R2K b - - 0 170
+170... Ng8     back: pg7                 FEN 5kn1/ppq2ppp/1rnpp3/3b1P2/3P4/2Q2P2/PP1B3P/1N2R2K w - - 1 171
+171. Bg5       back: Pc2                 FEN 5kn1/ppq2ppp/1rnpp3/3b1PB1/3P4/2Q2P2/PPP4P/1N2R2K b - - 2 171
+171... Ke8     back: bf8                 FEN 4kbn1/ppq2ppp/1rnpp3/3b1PB1/3P4/2Q2P2/PPP4P/1N2R2K w - - 3 172
+172. fxe6      back: Pg2                 FEN 4kbn1/ppq2ppp/1rnpP3/3b2B1/3P4/2Q2P2/PPP3PP/1N2R2K b - - 0 172
+172... fxe6    back: ra8                 FEN r3kbn1/ppq3pp/1rnpp3/3b2B1/3P4/2Q2P2/PPP3PP/1N2R2K w - - 0 173
+173. a4        back: Bf1                 FEN r3kbn1/ppq3pp/1rnpp3/3b2B1/P2P4/2Q2P2/1PP3PP/1N2RB1K b - - 0 173
+173... a5
+174. Na3
+174... Qc8
+175. Qd3
+175... Be7
+176. c4
+176... Bxg5    back: pd7                 FEN r1q1k1n1/1p1p2pp/1rnpp3/p2b2b1/P1PP4/N2Q1P2/1P4PP/4RB1K w - - 0 177
+177. cxd5      back: Ng1                 FEN r1q1k1n1/1p1p2pp/1rnpp3/p2P2b1/P2P4/N2Q1P2/1P4PP/4RBNK b - - 0 177
+177... Nce7
+178. Qxh7
+178... Kf8
+179. Nh3
+179... Bh6
+180. Nc4
+180... Nxd5
+181. g4
+181... Qd8     back: pe7                 FEN r2q1kn1/1p1pp1pQ/1r1pp2b/p2n4/P1NP2P1/5P1N/1P5P/4RB1K w - - 1 182
+182. g5        back: Pe2                 FEN r2q1kn1/1p1pp1pQ/1r1pp2b/p2n2P1/P1NP4/5P1N/1P2P2P/4RB1K b - - 0 182
+182... Ngf6
+183. gxf6
+183... exf6
+184. Nxb6
+184... Nxb6
+185. f4
+185... f5
+186. e4        back: Bc1                 FEN r2q1k2/1p1p2pQ/1n1pp2b/p4p2/P2PPP2/7N/1P5P/2B1RB1K b - - 0 186
+186... Qh4     back: bc8                 FEN r1b2k2/1p1p2pQ/1n1pp2b/p4p2/P2PPP1q/7N/1P5P/2B1RB1K w - - 1 187
+187. Re3
+187... fxe4
+188. Rg3
+188... Qf6
+189. Rg6
+189... Qf5
+190. Ng5       back: Pc2                 FEN r1b2k2/1p1p2pQ/1n1pp1Rb/p4qN1/P2PpP2/8/1PP4P/2B2B1K b - - 5 190
+190... Ke8
+191. Bg2
+191... Bxg5
+192. fxg5
+192... Kd8     back: ng8                 FEN r1bk2n1/1p1p2pQ/1n1pp1R1/p4qP1/P2Pp3/8/1PP3BP/2B4K w - - 1 193
+193. Qxg8+
+193... Kc7     back: ph7, rh8            FEN r1b3Qr/1pkp2pp/1n1pp1R1/p4qP1/P2Pp3/8/1PP3BP/2B4K w - - 1 194
+194. Qxg7      back: Nb1                 FEN r1b4r/1pkp2Qp/1n1pp1R1/p4qP1/P2Pp3/8/1PP3BP/1NB4K b - - 0 194
+194... hxg6
+195. Qxh8
+195... Qf2
+196. h4
+196... Qe1+
+197. Kh2       back: Rh1, Pe2            FEN r1b4Q/1pkp4/1n1pp1p1/p5P1/P2Pp2P/8/1PP1P1BK/1NB1q2R b - - 2 197
+197... Qxe2
+198. Nc3
+198... Qxc2
+199. Bf4
+199... Nc4
+200. Rf1
+200... b6
+201. d5        back: Ng1                 FEN r1b4Q/2kp4/1p1pp1p1/p2P2P1/P1n1pB1P/2N5/1Pq3BK/5RN1 b - - 0 201
+201... e5      back: bf8                 FEN r1b2b1Q/2kp4/1p1p2p1/p2Pp1P1/P1n1pB1P/2N5/1Pq3BK/5RN1 w - - 0 202
+202. Nb5+
+202... Kb8     back: ng8                 FEN rkb2bnQ/3p4/1p1p2p1/pN1Pp1P1/P1n1pB1P/8/1Pq3BK/5RN1 w - - 2 203
+203. Bc1
+203... Ne7     back: pg7                 FEN rkb2b1Q/3pn1p1/1p1p2p1/pN1Pp1P1/P1n1p2P/8/1Pq3BK/2B2RN1 w - - 4 204
+204. Qxf8      back: Ra1                 FEN rkb2Q2/3pn1p1/1p1p2p1/pN1Pp1P1/P1n1p2P/8/1Pq3BK/R1B2RN1 b - - 0 204
+204... Qxg2+   back: rh8                 FEN rkb2Q1r/3pn1p1/1p1p2p1/pN1Pp1P1/P1n1p2P/8/1P4qK/R1B2RN1 w - - 0 205
+205. Kxg2
+205... Rxf8
+206. Rxf8
+206... Kb7
+207. Re8       back: Pe2                 FEN r1b1R3/1k1pn1p1/1p1p2p1/pN1Pp1P1/P1n1p2P/8/1P2P1K1/R1B3N1 b - - 2 207
+207... Nxd5
+208. Nh3       back: Pc2                 FEN r1b1R3/1k1p2p1/1p1p2p1/pN1np1P1/P1n1p2P/7N/1PP1P1K1/R1B5 b - - 1 208
+208... Nf4+
+209. Nxf4
+209... exf4
+210. Kf2       back: Pg2                 FEN r1b1R3/1k1p2p1/1p1p2p1/pN4P1/P1n1pp1P/8/1PP1PKP1/R1B5 b - - 1 210
+210... e3+
+211. Kf1
+211... Kc6
+212. Na7+
+212... Kb7
+213. Nb5
+213... Kc6     back: bf8                 FEN r1b1Rb2/3p2p1/1pkp2p1/pN4P1/P1n2p1P/4p3/1PP1P1P1/R1B2K2 w - - 6 214
+214. Rxf8
+214... Nxb2    back: qd8                 FEN r1bq1R2/3p2p1/1pkp2p1/pN4P1/P4p1P/4p3/1nP1P1P1/R1B2K2 w - - 0 215
+215. Rxd8      back: Qd1                 FEN r1bR4/3p2p1/1pkp2p1/pN4P1/P4p1P/4p3/1nP1P1P1/R1BQ1K2 b - - 0 215
+215... Nxd1    back: rh8                 FEN r1bR3r/3p2p1/1pkp2p1/pN4P1/P4p1P/4p3/2P1P1P1/R1Bn1K2 w - - 0 216
+216. Rxh8
+216... Bb7
+217. Rxa8      back: Pd2                 FEN R7/1b1p2p1/1pkp2p1/pN4P1/P4p1P/4p3/2PPP1P1/R1Bn1K2 b - - 0 217
+217... Bxa8
+218. Na3
+218... Kc5     back: ng8                 FEN b5n1/3p2p1/1p1p2p1/p1k3P1/P4p1P/N3p3/2PPP1P1/R1Bn1K2 w - - 2 219
+219. Nb5       back: Ng1                 FEN b5n1/3p2p1/1p1p2p1/pNk3P1/P4p1P/4p3/2PPP1P1/R1Bn1KN1 b - - 3 219
+219... Kc6
+220. d3
+220... Ne7
+221. Nh3
+221... Kb7
+222. Nxd6+
+222... Ka6
+223. Nxf4
+223... Nf5     back: bf8                 FEN b4b2/3p2p1/kp1N2p1/p4nP1/P4N1P/3Pp3/2P1P1P1/R1Bn1K2 w - - 1 224
+224. Nxf5      back: Pb2                 FEN b4b2/3p2p1/kp4p1/p4NP1/P4N1P/3Pp3/1PP1P1P1/R1Bn1K2 b - - 0 224
+224... gxf5    back: qd8                 FEN b2q1b2/3p2p1/kp6/p4pP1/P4N1P/3Pp3/1PP1P1P1/R1Bn1K2 w - - 0 225
+225. Ke1       back: Bf1                 FEN b2q1b2/3p2p1/kp6/p4pP1/P4N1P/3Pp3/1PP1P1P1/R1BnKB2 b - - 1 225
+225... Qb8     back: rh8                 FEN bq3b1r/3p2p1/kp6/p4pP1/P4N1P/3Pp3/1PP1P1P1/R1BnKB2 w - - 2 226
+226. Nh3
+226... Qg3+
+227. Kxd1      back: Rh1                 FEN b4b1r/3p2p1/kp6/p4pP1/P6P/3Pp1qN/1PP1P1P1/R1BK1B1R b - - 0 227
+227... Ka7
+228. Ng1
+228... g6
+229. Nf3
+229... Bc5
+230. c3
+230... Bd5     back: ra8                 FEN r6r/k2p4/1p4p1/p1bb1pP1/P6P/2PPpNq1/1P2P1P1/R1BK1B1R w - - 1 231
+231. c4
+231... Bf7     back: pc7                 FEN r6r/k1pp1b2/1p4p1/p1b2pP1/P1P4P/3PpNq1/1P2P1P1/R1BK1B1R w - - 1 232
+232. Bxe3
+232... Bxe3
+233. d4
+233... Qf4     back: ng8                 FEN r5nr/k1pp1b2/1p4p1/p4pP1/P1PP1q1P/4bN2/1P2P1P1/R2K1B1R w - - 1 234
+234. g3        back: Nb1                 FEN r5nr/k1pp1b2/1p4p1/p4pP1/P1PP1q1P/4bNP1/1P2P3/RN1K1B1R b - - 0 234
+234... Qxg3
+235. Na3
+235... Re8
+236. Nb5+
+236... Kb8
+237. Rc1
+237... Bxc1
+238. Rg1
+238... Qf4
+239. Nxc7
+239... Qxc7
+240. Kxc1      back: Qd1                 FEN 1k2r1nr/2qp1b2/1p4p1/p4pP1/P1PP3P/5N2/1P2P3/2KQ1BR1 b - - 0 240
+240... Qxc4+
+241. Kd2
+241... f4      back: pe7                 FEN 1k2r1nr/3ppb2/1p4p1/p5P1/P1qP1p1P/5N2/1P1KP3/3Q1BR1 w - - 0 242
+242. e4        back: Bc1                 FEN 1k2r1nr/3ppb2/1p4p1/p5P1/P1qPPp1P/5N2/1P1K4/2BQ1BR1 b - e3 0 242
+242... Qb4+
+243. Ke2
+243... Bb3     back: pf7                 FEN 1k2r1nr/3ppp2/1p4p1/p5P1/Pq1PPp1P/1b3N2/1P2K3/2BQ1BR1 w - - 3 244
+244. Qd2       back: Pg2                 FEN 1k2r1nr/3ppp2/1p4p1/p5P1/Pq1PPp1P/1b3N2/1P1QK1P1/2B2BR1 b - - 4 244
+244... Qxa4
+245. Kf2
+245... d6
+246. Be2
+246... Rc8
+247. Qxf4      back: Ra1                 FEN 1kr3nr/4pp2/1p1p2p1/p5P1/q2PPQ1P/1b3N2/1P2BKP1/R1B3R1 b - - 0 247
+247... Qxa1
+248. d5
+248... Bc4     back: pc7                 FEN 1kr3nr/2p1pp2/1p1p2p1/p2P2P1/2b1PQ1P/5N2/1P2BKP1/q1B3R1 w - - 1 249
+249. Bxc4      back: Nb1                 FEN 1kr3nr/2p1pp2/1p1p2p1/p2P2P1/2B1PQ1P/5N2/1P3KP1/qNB3R1 b - - 0 249
+249... Qxb1    back: bf8                 FEN 1kr2bnr/2p1pp2/1p1p2p1/p2P2P1/2B1PQ1P/5N2/1P3KP1/1qB3R1 w - - 0 250
+250. Ba6       back: Pc2                 FEN 1kr2bnr/2p1pp2/Bp1p2p1/p2P2P1/4PQ1P/5N2/1PP2KP1/1qB3R1 b - - 1 250
+250... Qxc2+
+251. Kg3
+251... e5
+252. dxe6
+252... Rd8
+253. exf7
+253... Ne7
+254. Nd4       back: Pa2                 FEN 1k1r1b1r/2p1nP2/Bp1p2p1/p5P1/3NPQ1P/6K1/PPq3P1/2B3R1 b - - 2 254
+254... Qc5
+255. Qf6
+255... Rh7
+256. Rd1
+256... d5
+257. Ne6       back: Ra1                 FEN 1k1r1b2/2p1nP1r/Bp2NQp1/p1qp2P1/4P2P/6K1/PP4P1/R1BR4 b - - 1 257
+257... Qc2
+258. Qc3
+258... Qxc3+   back: bc8                 FEN 1kbr1b2/2p1nP1r/Bp2N1p1/p2p2P1/4P2P/2q3K1/PP4P1/R1BR4 w - - 0 259
+259. bxc3      back: Nb1                 FEN 1kbr1b2/2p1nP1r/Bp2N1p1/p2p2P1/4P2P/2P3K1/P5P1/RNBR4 b - - 0 259
+259... Bxe6
+260. Na3       back: Pc2                 FEN 1k1r1b2/2p1nP1r/Bp2b1p1/p2p2P1/4P2P/N1P3K1/P1P3P1/R1BR4 b - - 1 260
+260... Rxf7    back: ph7                 FEN 1k1r1b2/2p1nr1p/Bp2b1p1/p2p2P1/4P2P/N1P3K1/P1P3P1/R1BR4 w - - 0 261
+261. Nb5
+261... Re8
+262. Nd4
+262... Bc8
+263. Bxc8
+263... Kxc8    back: nb8                 FEN 1nk1rb2/2p1nr1p/1p4p1/p2p2P1/3NP2P/2P3K1/P1P3P1/R1BR4 w - - 0 264
+264. e5
+264... Nf5+    back: pe7                 FEN 1nk1rb2/2p1pr1p/1p4p1/p2pPnP1/3N3P/2P3K1/P1P3P1/R1BR4 w - - 1 265
+265. Nxf5
+265... Rxf5    back: pf7                 FEN 1nk1rb2/2p1pp1p/1p4p1/p2pPrP1/7P/2P3K1/P1P3P1/R1BR4 w - - 0 266
+266. Kh3
+266... Nc6
+267. Rxd5
+267... Bg7
+268. Be3       back: Qd1                 FEN 2k1r3/2p1ppbp/1pn3p1/p2RPrP1/7P/2P1B2K/P1P3P1/R2Q4 b - - 2 268
+268... e6      back: qd8                 FEN 2kqr3/2p2pbp/1pn1p1p1/p2RPrP1/7P/2P1B2K/P1P3P1/R2Q4 w - - 0 269
+269. Rxd8+     back: Ng1                 FEN 2kRr3/2p2pbp/1pn1p1p1/p3PrP1/7P/2P1B2K/P1P3P1/R2Q2N1 b - - 0 269
+269... Rxd8
+270. Qe1       back: Pd2                 FEN 2kr4/2p2pbp/1pn1p1p1/p3PrP1/7P/2P1B2K/P1PP2P1/R3Q1N1 b - - 1 270
+270... Rxe5
+271. h5
+271... Rd6
+272. h6
+272... Bxh6
+273. gxh6      back: Bf1                 FEN 2k5/2p2p1p/1pnrp1pP/p3r3/8/2P1B2K/P1PP2P1/R3QBN1 b - - 0 273
+273... Rd7
+274. g4
+274... Kb8     back: bc8, ng8            FEN 1kb3n1/2pr1p1p/1pn1p1pP/p3r3/6P1/2P1B2K/P1PP4/R3QBN1 w - - 1 275
+275. Nf3       back: Nb1                 FEN 1kb3n1/2pr1p1p/1pn1p1pP/p3r3/6P1/2P1BN1K/P1PP4/RN2QB2 b - - 2 275
+275... Re4
+276. Nh2
+276... Rxe3+
+277. Qxe3
+277... e5
+278. Kg2
+278... f5      back: qd8                 FEN 1kbq2n1/2pr3p/1pn3pP/p3pp2/6P1/2P1Q3/P1PP2KN/RN3B2 w - - 0 279
+279. Kg1       back: Rh1                 FEN 1kbq2n1/2pr3p/1pn3pP/p3pp2/6P1/2P1Q3/P1PP3N/RN3BKR b - - 1 279
+279... Nf6
+280. d3        back: Pe2                 FEN 1kbq4/2pr3p/1pn2npP/p3pp2/6P1/2PPQ3/P1P1P2N/RN3BKR b - - 0 280
+280... e4
+281. Bg2
+281... Nd5
+282. Qd2
+282... Qe7     back: bf8                 FEN 1kb2b2/2prq2p/1pn3pP/p2n1p2/4p1P1/2PP4/P1PQP1BN/RN4KR w - - 4 283
+283. Nf1       back: Ph2                 FEN 1kb2b2/2prq2p/1pn3pP/p2n1p2/4p1P1/2PP4/P1PQP1BP/RN3NKR b - - 5 283
+283... Ne5
+284. c4
+284... Nb4
+285. a3
+285... Nbc6
+286. gxf5      back: Bc1                 FEN 1kb2b2/2prq2p/1pn3pP/p3nP2/2P1p3/P2P4/2PQP1BP/RNB2NKR b - - 0 286
+286... Qc5+    back: rh8                 FEN 1kb2b1r/2pr3p/1pn3pP/p1q1nP2/2P1p3/P2P4/2PQP1BP/RNB2NKR w - - 1 287
+287. Qe3
+287... gxf5
+288. Qxc5
+288... Bxc5+
+289. e3
+289... Nd4
+290. Nbd2
+290... Nxc2
+291. Bb2
+291... Rg8
+292. d4
+292... Nxa1
+293. Bxa1
+293... Nf3+
+294. Kf2
+294... Nxd2
+295. dxc5
+295... Nxc4    back: pf7                 FEN 1kb3r1/2pr1p1p/1p5P/p1P2p2/2n1p3/P3P3/5KBP/B4N1R w - - 0 296
+296. Bd4
+296... Rgd8
+297. Ng3
+297... f4
+298. Bxe4      back: Pg2, Qd1            FEN 1kbr4/2pr1p1p/1p5P/p1P5/2nBBp2/P3P1N1/5KPP/3Q3R b - - 0 298
+298... fxe3+
+299. Ke1
+299... Rxd4    back: pd7                 FEN 1kbr4/2pp1p1p/1p5P/p1P5/2nrB3/P3p1N1/6PP/3QK2R w - - 0 300
+300. Qxd4      back: Pc2                 FEN 1kbr4/2pp1p1p/1p5P/p1P5/2nQB3/P3p1N1/2P3PP/4K2R b - - 0 300
+300... f5
+301. Qg7
+301... fxe4
+302. Kd1       back: Ra1                 FEN 1kbr4/2pp2Qp/1p5P/p1P5/2n1p3/P3p1N1/2P3PP/R2K3R b - - 1 302
+302... d5      back: ng8                 FEN 1kbr2n1/2p3Qp/1p5P/p1Pp4/2n1p3/P3p1N1/2P3PP/R2K3R w - d6 0 303
+303. cxb6
+303... Bg4+
+304. Ke1       back: Nb1                 FEN 1k1r2n1/2p3Qp/1P5P/p2p4/2n1p1b1/P3p1N1/2P3PP/RN2K2R b - - 2 304
+304... cxb6    back: bf8                 FEN 1k1r1bn1/6Qp/1p5P/p2p4/2n1p1b1/P3p1N1/2P3PP/RN2K2R w - - 0 305
+305. Qxg4      back: Pb2                 FEN 1k1r1bn1/7p/1p5P/p2p4/2n1p1Q1/P3p1N1/1PP3PP/RN2K2R b - - 0 305
+305... Ne5
+306. Qe2
+306... Nxh6
+307. Qb5
+307... Bc5     back: pe7                 FEN 1k1r4/4p2p/1p5n/pQbpn3/4p3/P3p1N1/1PP3PP/RN2K2R w - - 2 308
+308. Ra2       back: Pe2                 FEN 1k1r4/4p2p/1p5n/pQbpn3/4p3/P3p1N1/RPP1P1PP/1N2K2R b - - 3 308
+308... Nc4
+309. Ra1       back: Bc1                 FEN 1k1r4/4p2p/1p5n/pQbp4/2n1p3/P3p1N1/1PP1P1PP/RNB1K2R b - - 5 309
+309... Ng8     back: ra8                 FEN rk1r2n1/4p2p/1p6/pQbp4/2n1p3/P3p1N1/1PP1P1PP/RNB1K2R w - - 6 310
+310. Nc3
+310... a4
+311. Ngxe4     back: Bf1                 FEN rk1r2n1/4p2p/1p6/1Qbp4/p1n1N3/P1N1p3/1PP1P1PP/R1B1KB1R b - - 0 311
+311... Bd4
+312. g4
+312... Nxb2    back: pb7                 FEN rk1r2n1/1p2p2p/1p6/1Q1p4/p2bN1P1/P1N1p3/1nP1P2P/R1B1KB1R w - - 0 313
+313. Bxe3
+313... Bxe3
+314. Qxb2      back: Pd2                 FEN rk1r2n1/1p2p2p/1p6/3p4/p3N1P1/P1N1b3/1QPPP2P/R3KB1R b - - 0 314
+314... dxe4    back: bc8                 FEN rkbr2n1/1p2p2p/1p6/8/p3p1P1/P1N1b3/1QPPP2P/R3KB1R w - - 0 315
+315. Nxe4
+315... Bd4
+316. Qc1       back: Pf2                 FEN rkbr2n1/1p2p2p/1p6/8/p2bN1P1/P7/2PPPP1P/R1Q1KB1R b - - 2 316
+316... Bxa1
+317. Qxa1
+317... Rxd2    back: qd8                 FEN rkbq2n1/1p2p2p/1p6/8/p3N1P1/P7/2PrPP1P/Q3KB1R w - - 0 318
+318. Nxd2
+318... Bxg4
+319. Rg1
+319... Nf6
+320. f3
+320... Bh5     back: pf7                 FEN rk1q4/1p2pp1p/1p3n2/7b/p7/P4P2/2PNP2P/Q3KBR1 w - - 1 321
+321. Rg5
+321... Ka7
+322. Rb5       back: Pb2                 FEN r2q4/kp2pp1p/1p3n2/1R5b/p7/P4P2/1PPNP2P/Q3KB2 b - - 4 322
+322... Qd6     back: pg7                 FEN r7/kp2pppp/1p1q1n2/1R5b/p7/P4P2/1PPNP2P/Q3KB2 w - - 5 323
+323. b3        back: Bc1                 FEN r7/kp2pppp/1p1q1n2/1R5b/p7/PP3P2/2PNP2P/Q1B1KB2 b - - 0 323
+323... Rc8     back: nb8                 FEN 1nr5/kp2pppp/1p1q1n2/1R5b/p7/PP3P2/2PNP2P/Q1B1KB2 w - - 1 324
+324. Nc4       back: Ng1                 FEN 1nr5/kp2pppp/1p1q1n2/1R5b/p1N5/PP3P2/2P1P2P/Q1B1KBN1 b - - 2 324
+324... Qc7     back: pd7                 FEN 1nr5/kpqppppp/1p3n2/1R5b/p1N5/PP3P2/2P1P2P/Q1B1KBN1 w - - 3 325
+325. Be3
+325... Nc6
+326. Bxb6+
+326... Ka6     back: bf8                 FEN 2r2b2/1pqppppp/kBn2n2/1R5b/p1N5/PP3P2/2P1P2P/Q3KBN1 w - - 1 327
+327. Bxc7      back: Pd2                 FEN 2r2b2/1pBppppp/k1n2n2/1R5b/p1N5/PP3P2/2PPP2P/Q3KBN1 b - - 0 327
+327... Kxb5    back: rh8                 FEN 2r2b1r/1pBppppp/2n2n2/1k5b/p1N5/PP3P2/2PPP2P/Q3KBN1 w - - 0 328
+328. Nd6+      back: Pg2                 FEN 2r2b1r/1pBppppp/2nN1n2/1k5b/p7/PP3P2/2PPP1PP/Q3KBN1 b - - 1 328
+328... Ka6
+329. e4+
+329... Ka7
+330. Nxc8+
+330... Ka8
+331. Be5
+331... e6
+332. Nb6+
+332... Ka7
+333. Nxa4
+333... Bc5
+334. Nxc5
+334... Nxe5
+335. Qxe5      back: Ra1                 FEN 7r/kp1p1ppp/4pn2/2N1Q2b/4P3/PP3P2/2PP2PP/R3KBN1 b - - 0 335
+335... d6      back: pc7                 FEN 7r/kpp2ppp/3ppn2/2N1Q2b/4P3/PP3P2/2PP2PP/R3KBN1 w - - 0 336
+336. Qd4
+336... dxc5    back: qd8                 FEN 3q3r/kpp2ppp/4pn2/2p4b/3QP3/PP3P2/2PP2PP/R3KBN1 w - - 0 337
+337. Qxc5+     back: Rh1                 FEN 3q3r/kpp2ppp/4pn2/2Q4b/4P3/PP3P2/2PP2PP/R3KBNR b - - 0 337
+337... b6
+338. Qf2
+338... Nd7
+339. Kd1
+339... Nf6     back: ra8                 FEN r2q3r/k1p2ppp/1p2pn2/7b/4P3/PP3P2/2PP1QPP/R2K1BNR w - - 4 340
+340. Kc1
+340... Qd6
+341. a4
+341... Kb7
+342. Ne2
+342... Bg6     back: pa7                 FEN r6r/pkp2ppp/1p1qpnb1/8/P3P3/1P3P2/2PPNQPP/R1K2B1R w - - 3 343
+343. a5
+343... Rad8    back: bf8                 FEN 3r1b1r/pkp2ppp/1p1qpnb1/P7/4P3/1P3P2/2PPNQPP/R1K2B1R w - - 1 344
+344. Nc3
+344... Qc6     back: nb8                 FEN 1n1r1b1r/pkp2ppp/1pq1pnb1/P7/4P3/1PN2P2/2PP1QPP/R1K2B1R w - - 3 345
+345. b4
+345... Bxb4
+346. axb6      back: Nb1                 FEN 1n1r3r/pkp2ppp/1Pq1pnb1/8/1b2P3/2N2P2/2PP1QPP/RNK2B1R b - - 0 346
+346... axb6    back: pd7                 FEN 1n1r3r/1kpp1ppp/1pq1pnb1/8/1b2P3/2N2P2/2PP1QPP/RNK2B1R w - - 0 347
+347. Nb5
+347... Ba5
+348. Rxa5
+348... bxa5
+349. Qa7+
+349... Kc8
+350. Qxa5
+350... Qb6
+351. Nd6+
+351... Qxd6
+352. Nc3
+352... Rdf8
+353. e5
+353... Qc6
+354. exf6
+354... gxf6
+355. h4        back: Pb2                 FEN 1nk2r1r/2pp1p1p/2q1ppb1/Q7/7P/2N2P2/1PPP2P1/2K2B1R b - - 0 355
+355... h5      back: pb7                 FEN 1nk2r1r/1ppp1p2/2q1ppb1/Q6p/7P/2N2P2/1PPP2P1/2K2B1R w - - 0 356
+356. Be2       back: Pa2                 FEN 1nk2r1r/1ppp1p2/2q1ppb1/Q6p/7P/2N2P2/PPPPB1P1/2K4R b - - 1 356
+356... d6
+357. d4
+357... d5
+358. g3        back: Ra1                 FEN 1nk2r1r/1pp2p2/2q1ppb1/Q2p3p/3P3P/2N2PP1/PPP1B3/R1K4R b - - 0 358
+358... Qd6
+359. f4
+359... Nc6     back: pa7                 FEN 2k2r1r/ppp2p2/2nqppb1/Q2p3p/3P1P1P/2N3P1/PPP1B3/R1K4R w - - 1 360
+360. Qa4
+360... a6
+361. Rb1       back: Ng1                 FEN 2k2r1r/1pp2p2/p1nqppb1/3p3p/Q2P1P1P/2N3P1/PPP1B3/1RK3NR b - - 1 361
+361... Bf5
+362. Bd3
+362... Rhg8
+363. Bxf5
+363... exf5
+364. Nge2
+364... Rxg3    back: ng8                 FEN 2k2rn1/1pp2p2/p1nq1p2/3p1p1p/Q2P1P1P/2N3r1/PPP1N3/1RK4R w - - 0 365
+365. b4
+365... Rg2
+366. b5
+366... Nd8
+367. bxa6
+367... bxa6
+368. Kb2       back: Bc1                 FEN 2kn1rn1/2p2p2/p2q1p2/3p1p1p/Q2P1P1P/2N5/PKP1N1r1/1RB4R b - - 1 368
+368... Qc6
+369. Qb3
+369... Qb7
+370. Ka1
+370... Qxb3
+371. cxb3
+371... Nh6
+372. Rb2
+372... Re8     back: bf8                 FEN 2knrb2/2p2p2/p4p1n/3p1p1p/3P1P1P/1PN5/PR2N1r1/K1B4R w - - 3 373
+373. Rc2       back: Bf1                 FEN 2knrb2/2p2p2/p4p1n/3p1p1p/3P1P1P/1PN5/P1R1N1r1/K1B2B1R b - - 4 373
+373... Rf2
+374. Nd1       back: Pg2                 FEN 2knrb2/2p2p2/p4p1n/3p1p1p/3P1P1P/1P6/P1R1NrP1/K1BN1B1R b - - 6 374
+374... Ng4
+375. Nxf2
+375... Nxf2
+376. Rg1
+376... Nc6     back: pa7                 FEN 2k1rb2/p1p2p2/p1n2p2/3p1p1p/3P1P1P/1P6/P1R1NnP1/K1B2BR1 w - - 2 377
+377. a3        back: Pb2                 FEN 2k1rb2/p1p2p2/p1n2p2/3p1p1p/3P1P1P/PP6/1PR1NnP1/K1B2BR1 b - - 0 377
+377... Rxe2
+378. Bxe2
+378... Nxd4
+379. Bxa6+     back: Pe2                 FEN 2k2b2/p1p2p2/B4p2/3p1p1p/3n1P1P/PP6/1PR1PnP1/K1B3R1 b - - 0 379
+379... Kd7     back: bc8                 FEN 2b2b2/p1pk1p2/B4p2/3p1p1p/3n1P1P/PP6/1PR1PnP1/K1B3R1 w - - 1 380
+380. Bxc8+     back: Qd1                 FEN 2B2b2/p1pk1p2/5p2/3p1p1p/3n1P1P/PP6/1PR1PnP1/K1BQ2R1 b - - 0 380
+380... Kxc8    back: qd8                 FEN 2kq1b2/p1p2p2/5p2/3p1p1p/3n1P1P/PP6/1PR1PnP1/K1BQ2R1 w - - 0 381
+381. Qxd4
+381... Kb8
+382. Be3
+382... c5
+383. Qa4
+383... Ng4
+384. Qb5+
+384... Qb6     back: rh8                 FEN 1k3b1r/p4p2/1q3p2/1Qpp1p1p/5PnP/PP2B3/1PR1P1P1/K5R1 w - - 4 385
+385. Qe8+      back: Nb1                 FEN 1k2Qb1r/p4p2/1q3p2/2pp1p1p/5PnP/PP2B3/1PR1P1P1/KN4R1 b - - 5 385
+385... Kb7
+386. Qxf7+
+386... Ka6
+387. Qe8
+387... Rh7     back: ra8                 FEN r3Qb2/p6r/kq3p2/2pp1p1p/5PnP/PP2B3/1PR1P1P1/KN4R1 w - - 3 388
+388. Qxa8      back: Pd2                 FEN Q4b2/p6r/kq3p2/2pp1p1p/5PnP/PP2B3/1PRPP1P1/KN4R1 b - - 0 388
+388... Nxe3    back: pb7                 FEN Q4b2/pp5r/kq3p2/2pp1p1p/5P1P/PP2n3/1PRPP1P1/KN4R1 w - - 0 389
+389. dxe3
+389... Rh8     back: bc8                 FEN Q1b2b1r/pp6/kq3p2/2pp1p1p/5P1P/PP2P3/1PR1P1P1/KN4R1 w - - 1 390
+390. Qxc8      back: Bf1                 FEN 2Q2b1r/pp6/kq3p2/2pp1p1p/5P1P/PP2P3/1PR1P1P1/KN3BR1 b - - 0 390
+390... Qxb3    back: nb8                 FEN 1nQ2b1r/pp6/k4p2/2pp1p1p/5P1P/Pq2P3/1PR1P1P1/KN3BR1 w - - 0 391
+391. Qxf5
+391... Qxe3
+392. Rh1       back: Ng1                 FEN 1n3b1r/pp6/k4p2/2pp1Q1p/5P1P/P3q3/1PR1P1P1/KN3BNR b - - 1 392
+392... Nc6
+393. Rc3
+393... Nd4
+394. Qxd5
+394... Be7
+395. Nf3
+395... Qxc3    back: pf7                 FEN 7r/pp2bp2/k4p2/2pQ3p/3n1P1P/P1q2N2/1P2P1P1/KN3B1R w - - 0 396
+396. Nxc3
+396... Rd8
+397. e3+
+397... b5      back: ra8                 FEN r2r4/p3bp2/k4p2/1ppQ3p/3n1P1P/P1N1PN2/1P4P1/K4B1R w - - 0 398
+398. Bxb5+     back: Bc1                 FEN r2r4/p3bp2/k4p2/1BpQ3p/3n1P1P/P1N1PN2/1P4P1/K1B4R b - - 0 398
+398... Ka5     back: ng8                 FEN r2r2n1/p3bp2/5p2/kBpQ3p/3n1P1P/P1N1PN2/1P4P1/K1B4R w - - 1 399
+399. Qa2
+399... Nxb5    back: bc8                 FEN r1br2n1/p3bp2/5p2/knp4p/5P1P/P1N1PN2/QP4P1/K1B4R w - - 0 400
+400. Qb3       back: Pc2                 FEN r1br2n1/p3bp2/5p2/knp4p/5P1P/PQN1PN2/1PP3P1/K1B4R b - - 1 400
+400... Nxc3
+401. Qxc3+     back: Pd2                 FEN r1br2n1/p3bp2/5p2/k1p4p/5P1P/P1Q1PN2/1PPP2P1/K1B4R b - - 0 401
+401... Kb5
+402. Qb3+
+402... Ka5
+403. c4
+403... Bd7
+404. Qc3+
+404... Kb6
+405. e4
+405... f5
+406. e5
+406... Ka6
+407. d3
+407... Nh6     back: pb7                 FEN r2r4/pp1bbp2/k6n/2p1Pp1p/2P2P1P/P1QP1N2/1P4P1/K1B4R w - - 1 408
+408. Rf1
+408... Rac8
+409. b3
+409... b6
+410. Rd1       back: Bf1, Nb1            FEN 2rr4/p2bbp2/kp5n/2p1Pp1p/2P2P1P/PPQP1N2/6P1/KNBR1B2 b - - 1 410
+410... Ng4     back: nb8                 FEN 1nrr4/p2bbp2/kp6/2p1Pp1p/2P2PnP/PPQP1N2/6P1/KNBR1B2 w - - 2 411
+411. Qe1
+411... Nxe5
+412. Nxe5
+412... Bf6     back: pe7                 FEN 1nrr4/p2bpp2/kp3b2/2p1Np1p/2P2P1P/PP1P4/6P1/KNBRQB2 w - - 1 413
+413. b4
+413... Bh8
+414. Rd2
+414... Kb7
+415. g3
+415... Na6
+416. d4
+416... Kb8
+417. bxc5
+417... Nxc5
+418. Ka2       back: Ra1                 FEN 1krr3b/p2bpp2/1p6/2n1Np1p/2PP1P1P/P5P1/K2R4/RNB1QB2 b - - 1 418
+418... Ne4
+419. Bg2
+419... Bb5     back: pd7                 FEN 1krr3b/p2ppp2/1p6/1b2Np1p/2PPnP1P/P5P1/K2R2B1/RNB1Q3 w - - 4 420
+420. Bxe4
+420... Bxe5
+421. cxb5      back: Pe2                 FEN 1krr4/p2ppp2/1p6/1P2bp1p/3PBP1P/P5P1/K2RP3/RNB1Q3 b - - 0 421
+421... fxe4    back: ng8                 FEN 1krr2n1/p2ppp2/1p6/1P2b2p/3PpP1P/P5P1/K2RP3/RNB1Q3 w - - 0 422
+422. fxe5
+422... Rxc1
+423. Qxc1
+423... Rc8     back: qd8                 FEN 1krq2n1/p2ppp2/1p6/1P2P2p/3Pp2P/P5P1/K2RP3/RNQ5 w - - 1 424
+424. Rc2
+424... Rxc2+
+425. Qxc2
+425... e3
+426. Nc3
+426... f6      back: pc7                 FEN 1k1q2n1/p1ppp3/1p3p2/1P2P2p/3P3P/P1N1p1P1/K1Q1P3/R7 w - - 0 427
+427. exf6      back: Pb2                 FEN 1k1q2n1/p1ppp3/1p3P2/1P5p/3P3P/P1N1p1P1/KPQ1P3/R7 b - - 0 427
+427... Nxf6
+428. Qg6
+428... Kb7
+429. b4
+429... Qf8     back: nb8                 FEN 1n3q2/pkppp3/1p3nQ1/1P5p/1P1P3P/P1N1p1P1/K3P3/R7 w - - 1 430
+430. Rb1       back: Ng1                 FEN 1n3q2/pkppp3/1p3nQ1/1P5p/1P1P3P/P1N1p1P1/K3P3/1R4N1 b - - 2 430
+430... a5      back: bc8                 FEN 1nb2q2/1kppp3/1p3nQ1/pP5p/1P1P3P/P1N1p1P1/K3P3/1R4N1 w - a6 0 431
+431. bxa5      back: Bf1                 FEN 1nb2q2/1kppp3/1p3nQ1/PP5p/3P3P/P1N1p1P1/K3P3/1R3BN1 b - - 0 431
+431... Ka7
+432. Qc2       back: Bc1                 FEN 1nb2q2/k1ppp3/1p3n2/PP5p/3P3P/P1N1p1P1/K1Q1P3/1RB2BN1 b - - 2 432
+432... bxa5    back: ra8                 FEN rnb2q2/k1ppp3/5n2/pP5p/3P3P/P1N1p1P1/K1Q1P3/1RB2BN1 w - - 0 433
+433. Qb3
+433... Qg8     back: bf8                 FEN rnb2bq1/k1ppp3/5n2/pP5p/3P3P/PQN1p1P1/K3P3/1RB2BN1 w - - 2 434
+434. Qxg8      back: Rh1                 FEN rnb2bQ1/k1ppp3/5n2/pP5p/3P3P/P1N1p1P1/K3P3/1RB2BNR b - - 0 434
+434... Bb7     back: rh8                 FEN rn3bQr/kbppp3/5n2/pP5p/3P3P/P1N1p1P1/K3P3/1RB2BNR w - - 1 435
+435. Qxh8
+435... Bxh1
+436. Bh3
+436... Nc6     back: pf7                 FEN r4b1Q/k1pppp2/2n2n2/pP5p/3P3P/P1N1p1PB/K3P3/1RB3Nb w - - 2 437
+437. bxc6      back: Pf2                 FEN r4b1Q/k1pppp2/2P2n2/p6p/3P3P/P1N1p1PB/K3PP2/1RB3Nb b - - 0 437
+437... exf2
+438. Be3
+438... Bd5+
+439. Ka1
+439... dxc6
+440. Bxf2
+440... Ka6     back: pa7                 FEN r4b1Q/p1p1pp2/k1p2n2/p2b3p/3P3P/P1N3PB/4PB2/KR4N1 w - - 1 441
+441. Nf3
+441... Ne4
+442. Nxe4      back: Pb2                 FEN r4b1Q/p1p1pp2/k1p5/p2b3p/3PN2P/P4NPB/1P2PB2/KR6 b - - 0 442
+442... Bxe4
+443. Qe5
+443... f5      back: qd8                 FEN r2q1b2/p1p1p3/k1p5/p3Qp1p/3Pb2P/P4NPB/1P2PB2/KR6 w - - 0 444
+444. Ng5
+444... Bxb1    back: rh8                 FEN r2q1b1r/p1p1p3/k1p5/p3QpNp/3P3P/P5PB/1P2PB2/Kb6 w - - 0 445
+445. Ne6       back: Rh1                 FEN r2q1b1r/p1p1p3/k1p1N3/p3Qp1p/3P3P/P5PB/1P2PB2/Kb5R b - - 1 445
+445... Bg7
+446. Nc5+
+446... Kb6     back: nb8                 FEN rn1q3r/p1p1p1b1/1kp5/p1N1Qp1p/3P3P/P5PB/1P2PB2/Kb5R w - - 4 447
+447. Qxg7
+447... Be4
+448. Rc1
+448... Rg8
+449. Qh6       back: Pc2                 FEN rn1q2r1/p1p1p3/1kp4Q/p1N2p1p/3Pb2P/P5PB/1PP1PB2/K1R5 b - - 4 449
+449... e6      back: pg7                 FEN rn1q2r1/p1p3p1/1kp1p2Q/p1N2p1p/3Pb2P/P5PB/1PP1PB2/K1R5 w - - 0 450
+450. Qe3
+450... a4
+451. c4
+451... Re8     back: ng8                 FEN rn1qr1n1/p1p3p1/1kp1p3/2N2p1p/p1PPb2P/P3Q1PB/1P2PB2/K1R5 w - - 1 452
+452. d5        back: Nb1                 FEN rn1qr1n1/p1p3p1/1kp1p3/2NP1p1p/p1P1b2P/P3Q1PB/1P2PB2/KNR5 b - - 0 452
+452... cxd5
+453. cxd5
+453... Bxd5
+454. Nxe6+
+454... Kb7
+455. Nxd8+
+455... Rxd8
+456. Qc5
+456... Ne7     back: bf8                 FEN rn1r1b2/pkp1n1p1/8/2Qb1p1p/p6P/P5PB/1P2PB2/KNR5 w - - 2 457
+457. Qxc7+
+457... Ka6
+458. e4
+458... Bxe4
+459. Qc4+
+459... Ka5
+460. Qc3+
+460... Ka6
+461. Bf1+
+461... Bd3
+462. Bxd3+     back: Pd2                 FEN rn1r1b2/p3n1p1/k7/5p1p/p6P/P1QB2P1/1P1P1B2/KNR5 b - - 0 462
+462... Rxd3    back: pd7                 FEN rn3b2/p2pn1p1/k7/5p1p/p6P/P1Qr2P1/1P1P1B2/KNR5 w - - 0 463
+463. Qxd3+     back: Pc2                 FEN rn3b2/p2pn1p1/k7/5p1p/p6P/P2Q2P1/1PPP1B2/KNR5 b - - 0 463
+463... Kb7
+464. b4
+464... a5      back: qd8                 FEN rn1q1b2/1k1pn1p1/8/p4p1p/pP5P/P2Q2P1/2PP1B2/KNR5 w - - 0 465
+465. b5        back: Ng1                 FEN rn1q1b2/1k1pn1p1/8/pP3p1p/p6P/P2Q2P1/2PP1B2/KNR3N1 b - - 0 465
+465... d5
+466. Nf3
+466... Qd6     back: pc7                 FEN rn3b2/1kp1n1p1/3q4/pP1p1p1p/p6P/P2Q1NP1/2PP1B2/KNR5 w - - 2 467
+467. Ng5
+467... Nd7
+468. Re1       back: Pe2                 FEN r4b2/1kpnn1p1/3q4/pP1p1pNp/p6P/P2Q2P1/2PPPB2/KN2R3 b - - 5 468
+468... g6
+469. Ka2       back: Ra1                 FEN r4b2/1kpnn3/3q2p1/pP1p1pNp/p6P/P2Q2P1/K1PPPB2/RN2R3 b - - 1 469
+469... Ne5
+470. Qd4
+470... Nc8     back: pe7                 FEN r1n2b2/1kp1p3/3q2p1/pP1pnpNp/p2Q3P/P5P1/K1PPPB2/RN2R3 w - - 4 471
+471. Qc5
+471... Nc4
+472. Qxd6      back: Bf1                 FEN r1n2b2/1kp1p3/3Q2p1/pP1p1pNp/p1n4P/P5P1/K1PPPB2/RN2RB2 b - - 0 472
+472... cxd6    back: rh8                 FEN r1n2b1r/1k2p3/3p2p1/pP1p1pNp/p1n4P/P5P1/K1PPPB2/RN2RB2 w - - 0 473
+473. d3
+473... N8b6    back: bc8                 FEN r1b2b1r/1k2p3/1n1p2p1/pP1p1pNp/p1n4P/P2P2P1/K1P1PB2/RN2RB2 w - - 1 474
+474. dxc4
+474... Bg7
+475. Nd2
+475... Ka7
+476. cxd5
+476... Bc3
+477. Rad1
+477... Bd7
+478. e4
+478... Rac8
+479. Bd3
+479... Rhf8
+480. Bxb6+     back: Pf2                 FEN 2r2r2/k2bp3/1B1p2p1/pP1P1pNp/p3P2P/P1bB2P1/K1PN1P2/3RR3 b - - 0 480
+480... Kxb6
+481. Rf1
+481... Bxd2    back: qd8                 FEN 2rq1r2/3bp3/1k1p2p1/pP1P1pNp/p3P2P/P2B2P1/K1Pb1P2/3R1R2 w - - 0 482
+482. Ne6
+482... Qe8
+483. Nxf8
+483... Bc3     back: nb8                 FEN 1nr1qN2/3bp3/1k1p2p1/pP1P1p1p/p3P2P/P1bB2P1/K1P2P2/3R1R2 w - - 1 484
+484. Nxd7+
+484... Qxd7
+485. Rc1       back: Qd1                 FEN 1nr5/3qp3/1k1p2p1/pP1P1p1p/p3P2P/P1bB2P1/K1P2P2/2RQ1R2 b - - 1 485
+485... fxe4
+486. Bxe4
+486... Qc7     back: pd7                 FEN 1nr5/2qpp3/1k1p2p1/pP1P3p/p3B2P/P1b3P1/K1P2P2/2RQ1R2 w - - 1 487
+487. Qd3
+487... Qc5
+488. Bxg6
+488... Ka7
+489. Rb1
+489... Kb6     back: ng8                 FEN 1nr3n1/3pp3/1k1p2B1/pPqP3p/p6P/P1bQ2P1/K1P2P2/1R3R2 w - - 3 490
+490. Bxh5      back: Bc1                 FEN 1nr3n1/3pp3/1k1p4/pPqP3B/p6P/P1bQ2P1/K1P2P2/1RB2R2 b - - 0 490
+490... Qc4+
+491. Qxc4
+491... Rxc4
+492. Bg6
+492... Nf6     back: rh8                 FEN 1n5r/3pp3/1k1p1nB1/pP1P4/p1r4P/P1b3P1/K1P2P2/1RB2R2 w - - 2 493
+493. Be3+
+493... Kb7     back: bc8                 FEN 1nb4r/1k1pp3/3p1nB1/pP1P4/p1r4P/P1b1B1P1/K1P2P2/1R3R2 w - - 4 494
+494. Bd3       back: Ng1                 FEN 1nb4r/1k1pp3/3p1n2/pP1P4/p1r4P/P1bBB1P1/K1P2P2/1R3RN1 b - - 5 494
+494... Rg4
+495. f3        back: Pe2                 FEN 1nb4r/1k1pp3/3p1n2/pP1P4/p5rP/P1bBBPP1/K1P1P3/1R3RN1 b - - 0 495
+495... Rxg3    back: pf7                 FEN 1nb4r/1k1ppp2/3p1n2/pP1P4/p6P/P1bBBPr1/K1P1P3/1R3RN1 w - - 0 496
+496. Bf2
+496... Nh5
+497. e4
+497... Bf6     back: pg7                 FEN 1nb4r/1k1pppp1/3p1b2/pP1P3n/p3P2P/P2B1Pr1/K1P2B2/1R3RN1 w - - 1 498
+498. Be1
+498... e6
+499. Ne2
+499... Rh3     back: ph7                 FEN 1nb4r/1k1p1ppp/3ppb2/pP1P3n/p3P2P/P2B1P1r/K1P1N3/1R2BR2 w - - 2 500
+500. Bxa5
+500... Ng3     back: qd8                 FEN 1nbq3r/1k1p1ppp/3ppb2/BP1P4/p3P2P/P2B1Pnr/K1P1N3/1R3R2 w - - 1 501
+501. Bxd8      back: Qd1                 FEN 1nbB3r/1k1p1ppp/3ppb2/1P1P4/p3P2P/P2B1Pnr/K1P1N3/1R1Q1R2 b - - 0 501
+501... Rh1
+502. Ba5
+502... Rxf1
+503. Qd2
+503... Rxf3
+504. Ng1
+504... Rxd3
+505. Qxd3      back: Pg2                 FEN 1nb4r/1k1p1ppp/3ppb2/BP1P4/p3P2P/P2Q2n1/K1P3P1/1R4N1 b - - 0 505
+505... Nh1
+506. Nh3
+506... Ka8
+507. Rb4       back: Nb1                 FEN knb4r/3p1ppp/3ppb2/BP1P4/pR2P2P/P2Q3N/K1P3P1/1N5n b - - 4 507
+507... Na6
+508. bxa6
+508... Ng3
+509. Qb5
+509... Ka7
+510. Qb6+
+510... Ka8     back: pa7, qd8            FEN k1bq3r/p2p1ppp/PQ1ppb2/B2P4/pR2P2P/P5nN/K1P3P1/1N6 w - - 5 511
+511. Qb8#
+
+Final position: kQbq3r/p2p1ppp/P2ppb2/B2P4/pR2P2P/P5nN/K1P3P1/1N6 b - - 6 511
