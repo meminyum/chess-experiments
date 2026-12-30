@@ -1,0 +1,146 @@
+[
+ {
+  "before": "11.Nd5",
+  "fen": "r1b2rk1/3nppbp/p2p1np1/qpp5/2PPP3/2N1BP2/PP1QN1PP/1K1R1B1R w - - 0 11",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "h4",
+    "+0.60"
+   ],
+   [
+    "dxc5",
+    "+0.51"
+   ]
+  ]
+ },
+ {
+  "before": "11...Nxd5",
+  "fen": "r1b2rk1/3nppbp/p2p1np1/qppN4/2PPP3/4BP2/PP1QN1PP/1K1R1B1R b - - 1 11",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "Nxd5",
+    "-0.36"
+   ],
+   [
+    "Qd8",
+    "+1.30"
+   ]
+  ]
+ },
+ {
+  "before": "12.Qxa5",
+  "fen": "r1b2rk1/3nppbp/p2p2p1/qppn4/2PPP3/4BP2/PP1QN1PP/1K1R1B1R w - - 0 12",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "Qxa5",
+    "-0.63"
+   ],
+   [
+    "cxd5",
+    "-0.82"
+   ]
+  ]
+ },
+ {
+  "before": "12...Nxe3",
+  "fen": "r1b2rk1/3nppbp/p2p2p1/Qppn4/2PPP3/4BP2/PP2N1PP/1K1R1B1R b - - 0 12",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "Nxe3",
+    "-0.30"
+   ],
+   [
+    "Nb4",
+    "+7.66"
+   ]
+  ]
+ },
+ {
+  "before": "13.Rc1",
+  "fen": "r1b2rk1/3nppbp/p2p2p1/Qpp5/2PPP3/4nP2/PP2N1PP/1K1R1B1R w - - 0 13",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "Rd3",
+    "-0.48"
+   ],
+   [
+    "Rc1",
+    "-0.61"
+   ]
+  ]
+ },
+ {
+  "before": "16.Bxc4",
+  "fen": "1rb2rk1/3nppbp/p2p2p1/Q1p5/2pPP3/5P2/PP4PP/1KN2B1R w - - 2 16",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "Bxc4",
+    "-2.32"
+   ],
+   [
+    "Kc2",
+    "-4.53"
+   ]
+  ]
+ },
+ {
+  "before": "19...c4",
+  "fen": "1rb2rk1/4ppbp/pn1p2p1/2p5/4P3/1B3P2/PP1QN1PP/1K5R b - - 3 19",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "c4",
+    "-6.32"
+   ],
+   [
+    "a5",
+    "-2.79"
+   ]
+  ]
+ },
+ {
+  "before": "22.Nd4",
+  "fen": "1rb2rk1/4ppbp/pn1p2p1/8/4P3/3Q1P2/PpB1N1PP/1K5R w - - 0 22",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "h4",
+    "-6.48"
+   ],
+   [
+    "Qe3",
+    "-6.70"
+   ]
+  ]
+ },
+ {
+  "before": "30.Rxc1",
+  "fen": "2r3k1/4ppbp/3p2p1/8/4P3/QP3P2/1p4PP/1KrR4 w - - 3 30",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "best": [
+   [
+    "Rxc1",
+    "#-2"
+   ],
+   [
+    "Ka2",
+    "#-1"
+   ]
+  ]
+ }
+]

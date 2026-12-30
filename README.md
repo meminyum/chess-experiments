@@ -6,6 +6,7 @@ I make short videos about chess bots with weird rules, and about chess and math.
 |---|---|---|
 | [001](001-worst-move-bot/) | Can a bot that always plays the worst move lose every game? | No. Against a random bot it lost 822 of 1,000 games and drew 178. It never won. |
 | [002](002-pieces-come-back/) | If captured pieces come back after ten moves, can anyone still win? | Yes. 996 of 1,000 games ended in checkmate. In normal chess, the same bots draw more than half. |
+| [003](003-tals-queen/) | Did Mikhail Tal really give away his queen for free in 1958? | No. He got a knight and a bishop for her, and the engine says it was his best move. |
 
 More experiments are added when their videos are out.
 
