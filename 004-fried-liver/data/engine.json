@@ -1,0 +1,298 @@
+[
+ {
+  "before": "3...Nf6",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 31,
+  "played": "+0.20",
+  "best": [
+   [
+    "Bc5",
+    "+0.22"
+   ],
+   [
+    "Nf6",
+    "+0.23"
+   ],
+   [
+    "Be7",
+    "+0.42"
+   ]
+  ]
+ },
+ {
+  "before": "4.Ng5",
+  "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 33,
+  "played": "+0.21",
+  "best": [
+   [
+    "d3",
+    "+0.19"
+   ],
+   [
+    "Ng5",
+    "+0.13"
+   ],
+   [
+    "d4",
+    "+0.12"
+   ]
+  ]
+ },
+ {
+  "before": "4...d5",
+  "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 28,
+  "played": "+0.05",
+  "best": [
+   [
+    "d5",
+    "+0.07"
+   ],
+   [
+    "Bc5",
+    "+1.04"
+   ],
+   [
+    "Qe7",
+    "+2.52"
+   ]
+  ]
+ },
+ {
+  "before": "5.exd5",
+  "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pp1N1/2B1P3/8/PPPP1PPP/RNBQK2R w KQkq - 0 5",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 37,
+  "played": "+0.08",
+  "best": [
+   [
+    "exd5",
+    "+0.15"
+   ],
+   [
+    "Bb5",
+    "-2.19"
+   ],
+   [
+    "Bb3",
+    "-2.25"
+   ]
+  ]
+ },
+ {
+  "before": "5...Nxd5",
+  "fen": "r1bqkb1r/ppp2ppp/2n2n2/3Pp1N1/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 5",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 37,
+  "played": "+0.97",
+  "best": [
+   [
+    "Na5",
+    "+0.00"
+   ],
+   [
+    "b5",
+    "+0.50"
+   ],
+   [
+    "Nb4",
+    "+0.74"
+   ]
+  ]
+ },
+ {
+  "before": "6.Nxf7",
+  "fen": "r1bqkb1r/ppp2ppp/2n5/3np1N1/2B5/8/PPPP1PPP/RNBQK2R w KQkq - 0 6",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 37,
+  "played": "+0.79",
+  "best": [
+   [
+    "d4",
+    "+0.86"
+   ],
+   [
+    "Nxf7",
+    "+0.59"
+   ],
+   [
+    "d3",
+    "-0.24"
+   ]
+  ]
+ },
+ {
+  "before": "6...Kxf7",
+  "fen": "r1bqkb1r/ppp2Npp/2n5/3np3/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 6",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 42,
+  "played": "+0.76",
+  "best": [
+   [
+    "Kxf7",
+    "+0.70"
+   ],
+   [
+    "Qh4",
+    "+5.51"
+   ],
+   [
+    "Qf6",
+    "+6.50"
+   ]
+  ]
+ },
+ {
+  "before": "7.Qf3+",
+  "fen": "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/8/PPPP1PPP/RNBQK2R w KQ - 0 7",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 31,
+  "played": "+0.66",
+  "best": [
+   [
+    "Qf3+",
+    "+0.83"
+   ],
+   [
+    "d4",
+    "-4.45"
+   ],
+   [
+    "Nc3",
+    "-4.69"
+   ]
+  ]
+ },
+ {
+  "before": "7...Kg8",
+  "fen": "r1bq1b1r/ppp2kpp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQ - 1 7",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 7,
+  "played": "#+3",
+  "best": [
+   [
+    "Ke6",
+    "+0.67"
+   ],
+   [
+    "Ke7",
+    "+2.95"
+   ],
+   [
+    "Qf6",
+    "+3.41"
+   ]
+  ]
+ },
+ {
+  "before": "8.Bxd5+",
+  "fen": "r1bq1bkr/ppp3pp/2n5/3np3/2B5/5Q2/PPPP1PPP/RNB1K2R w KQ - 2 8",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 44,
+  "played": "#+3",
+  "best": [
+   [
+    "Bxd5+",
+    "#+3"
+   ],
+   [
+    "Qxd5+",
+    "#+3"
+   ],
+   [
+    "Nc3",
+    "+1.99"
+   ]
+  ]
+ },
+ {
+  "before": "8...Qxd5",
+  "fen": "r1bq1bkr/ppp3pp/2n5/3Bp3/8/5Q2/PPPP1PPP/RNB1K2R b KQ - 0 8",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 2,
+  "played": "#+2",
+  "best": [
+   [
+    "Qxd5",
+    "#+2"
+   ],
+   [
+    "Be6",
+    "#+1"
+   ]
+  ]
+ },
+ {
+  "before": "9.Qxd5+",
+  "fen": "r1b2bkr/ppp3pp/2n5/3qp3/8/5Q2/PPPP1PPP/RNB1K2R w KQ - 0 9",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 38,
+  "played": "#+2",
+  "best": [
+   [
+    "Qxd5+",
+    "#+2"
+   ],
+   [
+    "d3",
+    "-6.82"
+   ],
+   [
+    "Qb3",
+    "-6.83"
+   ]
+  ]
+ },
+ {
+  "before": "9...Be6",
+  "fen": "r1b2bkr/ppp3pp/2n5/3Qp3/8/8/PPPP1PPP/RNB1K2R b KQ - 0 9",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 1,
+  "played": "#+1",
+  "best": [
+   [
+    "Be6",
+    "#+1"
+   ]
+  ]
+ },
+ {
+  "before": "10.Qxe6#",
+  "fen": "r4bkr/ppp3pp/2n1b3/3Qp3/8/8/PPPP1PPP/RNB1K2R w KQ - 1 10",
+  "engine": "Stockfish 19",
+  "depth": 24,
+  "legal": 37,
+  "played": "#+1",
+  "best": [
+   [
+    "Qxe6#",
+    "#+1"
+   ],
+   [
+    "Qf3",
+    "+7.50"
+   ],
+   [
+    "Qe4",
+    "+7.50"
+   ]
+  ]
+ }
+]
