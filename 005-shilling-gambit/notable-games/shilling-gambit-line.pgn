@@ -1,0 +1,11 @@
+[Event "Blackburne Shilling Gambit, example line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Him"]
+[Black "You"]
+[Result "0-1"]
+
+{ An example line, not a game between two known players. }
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 { The terrible move. } 4. Nxe5 { The first bait. 4. Nxd4 is best. }
+4... Qg5 5. Nxf7 { The losing move. 5. O-O is best. } 5... Qxg2 6. Rf1 Qxe4+ 7. Be2 Nf3# 0-1

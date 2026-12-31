@@ -8,6 +8,7 @@ I make short videos about chess bots with weird rules, and about chess and math.
 | [002](002-pieces-come-back/) | If captured pieces come back after ten moves, can anyone still win? | Yes. 996 of 1,000 games ended in checkmate. In normal chess, the same bots draw more than half. |
 | [003](003-tals-queen/) | Did Mikhail Tal really give away his queen for free in 1958? | No. He got a knight and a bishop for her, and the engine says it was his best move. |
 | [004](004-fried-liver/) | Does the Fried Liver Attack win by force? | No. If the black king steps forward, White is only about 0.7 pawns better. If he runs back, it is checkmate in three. |
+| [005](005-shilling-gambit/) | Is the Blackburne Shilling Gambit a good opening? | No. It costs Black about one pawn if White stays calm. It only wins if White takes two baits in a row. |
 
 More experiments are added when their videos are out.
 
