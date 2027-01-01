@@ -9,6 +9,7 @@ I make short videos about chess bots with weird rules, and about chess and math.
 | [003](003-tals-queen/) | Did Mikhail Tal really give away his queen for free in 1958? | No. He got a knight and a bishop for her, and the engine says it was his best move. |
 | [004](004-fried-liver/) | Does the Fried Liver Attack win by force? | No. If the black king steps forward, White is only about 0.7 pawns better. If he runs back, it is checkmate in three. |
 | [005](005-shilling-gambit/) | Is the Blackburne Shilling Gambit a good opening? | No. It costs Black about one pawn if White stays calm. It only wins if White takes two baits in a row. |
+| [006](006-legals-mate/) | Can you really give away your queen and win by move 8? | Yes, if he takes her. If he takes the knight, you are a pawn up. But chase the bishop with a small pawn first: without that move, the same idea loses a piece. |
 
 More experiments are added when their videos are out.
 
